@@ -1,0 +1,23 @@
+{
+  "name": "my-neon-theme",
+  "displayName": "My Neon Theme",
+  "description": "A soft, high-contrast pastel color theme featuring gentle pink and calming purple tones, inspired by Japanese aesthetics.",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.104.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Pastel Dream(Dark)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Pastel Dream(Dark)-color-theme.json"
+      }
+    ]
+  }
+}
+
+

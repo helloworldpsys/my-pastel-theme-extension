@@ -7,7 +7,7 @@
         "editor.background": "#20202F",
         "editor.foreground": "#E0E0E0",
         "activityBarBadge.background": "#1a1a2a",
-        "sideBarTitle.foreground": "#bbbbbb"  // <--- NO COMMA HERE!
+        "sideBarTitle.foreground": "#bbbbbb"  
     },
 	"tokenColors": [
 		{
